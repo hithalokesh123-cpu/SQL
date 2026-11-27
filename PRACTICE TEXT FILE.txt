@@ -1,0 +1,39 @@
+sql invented by :Donald D.Chamberlin and Raymond.F.Boyce in the 1974
+MEANING SQL ,DATA,DATABASE,
+DATABASE TWO TYPES
+DBMS AND RDBMS 
+
+Characteristics:
+=>maintain and manage the data from database
+=>it also provide 2 important feactures:
+  1) security and 2)Authorization
+=>in DBMS data is stored in file format
+=>use query language to communicate with the database through DBMS
+
+RDBMS
+advance version of DBMS
+characteristics:
+=>maintain and manage the data from database
+=>it also provide 2 important feactures:
+  1) security and 2)Authorization
+=>in RDBMS data is stored in file format
+=>use SQL language to communicate with the database through DBMS
+
+
+Relational model => it is dummy model not a software it is invented  by Edger Frank Codd in 1970
+if DBMS ==== follow ==== Relational model === then it is  RDBMS
+   DBMS ==== follow ==== E>F Codd rules === then also it is  RDBMS
+
+
+difference b/w DBMS and RDBMS
+maintain and manage 
+two imp feactues: Security and Authorization
+file format     ,    table format
+query language to communicate with the database  ,     SQL 
+no relationship b/w data   ,     Relationship b/w data
+not well-structured        ,     well-structured
+normalization is not possible    , Normalization is possible
+perform CRUD operation is difficult compared to RDBMS     ,     CRUD operation is easier compared to DBMS
+
+
+4 EfCodd Rules
