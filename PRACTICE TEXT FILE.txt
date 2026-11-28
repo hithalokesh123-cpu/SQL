@@ -35,5 +35,67 @@ not well-structured        ,     well-structured
 normalization is not possible    , Normalization is possible
 perform CRUD operation is difficult compared to RDBMS     ,     CRUD operation is easier compared to DBMS
 
+Ther are 13 E.F.Codd Rules they can represented in (Rule 0 to Rule 12)
+ all these Comprise and made it to 4 EfCodd Rules:
+=> Data enter into the cell must be single value
+=> in RDBMS  we can store everything in the form of table including meta data
+   => the further details of the data is known as meta data
+   =>the table which consists of metadata is known as meta table
+=> In RDBMS we can store the data in multiple table ,we can establish relationship b/w the table using key attributes
+=> Data enter into the cell must be validated by 2 step 
+     => by assigning data type
+     => by assigning constraints
 
-4 EfCodd Rules
+DATATYPE
+=>CHAR  => STOTRE CH ,2000, fixed length memory allocation ,char(size)
+=>VARCHAR (2000ch),variable length allocation   /VARCHAR2(4000ch)  varchar2(size)
+=>NUMBER number(precision,scale)
+=>DATE 'dd-mon-yyyy'
+=>LARGE OBJECT
+   *CLOB  (4GB)
+   *BLOB  (4GB)
+
+CONSTRAINTS
+=>UNIQUE=>AVOID THE DUPLICATE VALUES
+=> NOT NULL=> AVOID THE  NULL VALUE
+=>CHECK => IT IS USED ALONG THE CONDITION IF CONDITION IS TRUE THE VALUE WILL BE ACCEPTED IF NOT VALUE WILL BE REJECT
+             check(SID>0)
+             check(Phno>0) ,check(length(phno)=10)
+
+=>primary key
+=>foreign key
+
+5 statements :
+1)DDL =>create,rename,alter,truncate,drop
+2)DML => insert update delete
+3)TCL =>commit ,rollback,savepoint
+4)DCL => grant,revoke
+5)DQL =>select,projection,selection,joins
+
+projection syntax:
+select colname from tablename
+select * from table name
+select distinct colname1,colname2 from table name
+select expression from table name
+select expression as "allias name" from tablename
+
+SELECTION:
+SYNTAX
+SELECT */COLNAME/EXPRESSION [ALLIAS]
+FROM EMP
+WHERE<FILTER CONDITION>
+
+OPERATOR:
+1) ARITHMETIC OPERATOR (+,-,*,/)
+2) COMPARISION OPERATOR (==,!=)
+3) RELATIONAL OPERATOR  (<,>,<=,>=)
+4)LOGICAL OPERATOR  (AND , OR, NOT)
+5)CONCATENATION OPERATOR  (||)
+6) SPECIAL OPERATORS
+   => IN, NOT IN
+   => BETWEEN ,NOT BETWEEN
+   => IS ,IS NOT
+   => LIKE ,NOT LIKE 
+7) SUB QUERY OPERATOR 
+   => ANY
+   => ALL
